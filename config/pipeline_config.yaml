@@ -1,0 +1,17 @@
+paths:
+  bronze: bronze
+  silver: silver/students_clean.csv
+  gold: gold/students_report.csv
+  rejects: silver/students_rejects.csv
+  logs: logs/etl.log
+
+business_rules:
+  pass_marks: 75
+  max_marks: 100
+  min_marks: 0
+
+deduplication:
+  hash_columns:
+    - Name
+    - City
+  keep_strategy: highest_marks

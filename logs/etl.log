@@ -1,0 +1,8 @@
+2026-02-03 11:25:00,530 | INFO | ETL PIPELINE STARTED
+2026-02-03 11:25:00,536 | INFO | Extracted 13 records from bronze layer
+2026-02-03 11:25:00,545 | INFO | Silver transformation completed | Valid records: 8 | Rejected records: 5 | Duplicates removed: 2
+2026-02-03 11:25:00,547 | INFO | Silver data written to silver/students_clean.csv
+2026-02-03 11:25:00,547 | INFO | Reject data written to silver/students_rejects.csv
+2026-02-03 11:25:00,549 | INFO | Gold transformation completed
+2026-02-03 11:25:00,550 | INFO | Gold data written to gold/students_report.csv
+2026-02-03 11:25:00,550 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
